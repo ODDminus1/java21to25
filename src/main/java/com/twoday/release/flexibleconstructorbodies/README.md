@@ -1,4 +1,4 @@
-# JEP 513 - Java 24 - Flexible Constructor Bodies
+# JEP 513 - Java 25 - Flexible Constructor Bodies
 
 Nå trenger ikke kallet til super lenger å forekomme som første linje i konstruktøren.
 

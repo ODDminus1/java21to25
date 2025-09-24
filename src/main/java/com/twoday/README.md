@@ -1,4 +1,4 @@
-<h1>JDK 25 <img src="src/main/resources/java.png" height="50px" /></h1>
+<h1>Java 25 <img src="src/main/resources/java.png" height="50px" /></h1>
 
 Siste versjon av Java.
 
