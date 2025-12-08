@@ -1,10 +1,10 @@
 void main() {
-    var fold = Stream.of(1, 2, 3, 4, 5, 6, 7, 8, 9)
+    var scan = Stream.of(1, 2, 3, 4, 5, 6, 7, 8, 9)
             .gather(Gatherers.scan(StringBuilder::new, biFunction()))
             .map(StringBuilder::toString)
             .toList();
-    System.out.printf("List size: %s%n", fold.size());
-    System.out.printf("Fold: %s%n", String.join("\n", fold));
+    System.out.printf("List size: %s%n", scan.size());
+    System.out.printf("Fold: %s%n", String.join("\n", scan));
 }
 
 private static BiFunction<StringBuilder, Integer, StringBuilder> biFunction() {

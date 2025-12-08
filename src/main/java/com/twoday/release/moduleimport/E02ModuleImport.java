@@ -7,5 +7,6 @@ public class E02ModuleImport {
         List<Integer> list = List.of(1, 2, 3);
         Set<Integer> set = Set.of(1, 2, 3);
         Map<Integer, String> map = Map.of(1, "A", 2, "B", 3, "C");
+        BigInteger bigInt = BigInteger.ONE;
     }
 }

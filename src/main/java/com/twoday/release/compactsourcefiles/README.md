@@ -3,7 +3,7 @@
 Inngangsterskelen til Java har lenge vært enormt høy.
 
 ```java
-public class myClass {
+public class MyClass {
     static void main(String... args){}
 }
 ```

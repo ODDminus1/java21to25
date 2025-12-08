@@ -4,26 +4,23 @@ import java.util.concurrent.Executors;
 
 public class E01VirtualThreadsSynchronized {
     static void main() {
-        var syncronizedCounter = new SyncronizedCounter();
+        var synchronizedSleeper = new SynchronizedSleeper();
         try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {
             for (int i = 0; i < 100_000; i++) {
-                executor.submit(syncronizedCounter::increment);
+                executor.submit(synchronizedSleeper::run);
             }
+            executor.submit(() -> System.out.println("Hei"));
         }
-        System.out.println(syncronizedCounter.count);
     }
 
-    static class SyncronizedCounter {
-        int count = 0;
-
-        void increment() {
+    static class SynchronizedSleeper {
+        void run() {
             try {
-                Thread.sleep(1000);
+                synchronized (this) {
+                    Thread.sleep(1000);
+                }
             } catch (InterruptedException e) {
                 throw new RuntimeException(e);
-            }
-            synchronized (this) {
-                count++;
             }
         }
     }
